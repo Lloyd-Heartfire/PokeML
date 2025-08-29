@@ -1,0 +1,33 @@
+# --- Environnements virtuels ---
+venv/
+.venv/
+
+# --- Dépendances ---
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+
+# --- Environnements ---
+.env
+*.env
+.env.local
+.env.*.local
+
+# --- IDE / Éditeurs ---
+.vscode/
+.idea/
+*.swp
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+
+# --- Logs ---
+*.log
+logs/
+
+# --- DB ---
+database.sqlite
