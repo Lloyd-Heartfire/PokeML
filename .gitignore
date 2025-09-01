@@ -31,3 +31,6 @@ logs/
 
 # --- DB ---
 database.sqlite
+data/extracted
+data/processed
+data/backups
